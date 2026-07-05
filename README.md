@@ -91,7 +91,6 @@ flo-product-analysis/
 │
 ├── README.md
 ├── Flo_Product_Strategy_Growth_Analysis.pdf
-└── assets/
 ```
 
 ---
@@ -117,7 +116,7 @@ flo-product-analysis/
 
 B.Tech Biotechnology, NSUT
 
-Aspiring Product Analyst | Business Analyst | Data Analyst
+Product Analyst | Business Analyst | Data Analyst
 
 - LinkedIn: *(https://www.linkedin.com/in/mohdanasnsut/)*
 - Email: mohdanas9832@gmail.com
